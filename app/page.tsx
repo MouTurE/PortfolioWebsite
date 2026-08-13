@@ -31,8 +31,8 @@ export default function Home() {
   return (
     <div className="transition-all duration-400 bg-(--background) m-2">
       <header className="flex justify-between content-center text-(--foreground) border-(--foreground)/50 border-1 rounded-sm px-3 py-1">
-        <div className="flex border-0 border-red-500">
-          <h1 className="text-xl">
+        <div className="flex align-center p-1 border-0 border-red-500">
+          <h1 className="text-sm sm:text-lg">
             <b>MUSTAFA TÜRKALP</b>
           </h1>
         </div>
