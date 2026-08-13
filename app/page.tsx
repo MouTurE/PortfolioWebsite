@@ -29,17 +29,30 @@ export default function Home() {
   }, [theme]);
 
   return (
-    <div>
-      <main className="min-h-full bg-(--background)">
-        <button
-          onClick={() => setTheme(theme === "light" ? "dark" : "light")}
-          className="rounded-sm p-1 hover:bg-(--btn-hover) cursor-pointer text-(--foreground)"
-        >
-          {theme === "light" ? "Dark Mode" : "Light Mode"}
-        </button>
-        <LocaleChanger />
+    <div className="transition-all duration-400 bg-(--background) m-2">
+      <header className="flex justify-between content-center text-(--foreground) border-(--foreground)/50 border-1 rounded-sm px-3 py-1">
+        <div className="flex border-0 border-red-500">
+          <h1 className="text-xl">
+            <b>MUSTAFA TÜRKALP</b>
+          </h1>
+        </div>
+
+        <div className="flex border-green-500 border-0">
+          <button
+            onClick={() => setTheme(theme === "light" ? "dark" : "light")}
+            className="rounded-sm p-1 hover:bg-(--btn-hover) cursor-pointer"
+          >
+            {theme === "light" ? "Dark Mode" : "Light Mode"}
+          </button>
+          <LocaleChanger />
+        </div>
+      </header>
+
+      <main className="flex h-[87dvh]">
         <p className="text-(--foreground)">{t("text")}</p>
       </main>
+
+      <footer className="text-(--foreground)">© 2026 Mustafa Türkalp</footer>
     </div>
   );
 }

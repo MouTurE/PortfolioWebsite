@@ -23,7 +23,7 @@ function LocaleChanger() {
 
   return (
     <select
-      className="rounded-sm p-1 bg-(--background) text-(--foreground)"
+      className="rounded-sm p-1 bg-(--background) text-(--foreground) cursor-pointer"
       name="language"
       id="language"
       onChange={(e) => handleLanguageChange(e.target.value)}
